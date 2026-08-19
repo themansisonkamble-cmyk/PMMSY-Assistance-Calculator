@@ -1,0 +1,1022 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FishAssist | PMMSY Assistance Estimator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+    <!-- =====================================================
+         HEADER
+    ====================================================== -->
+
+    <header class="header">
+
+        <div class="logo">
+            🐟 FishAssist
+        </div>
+
+        <nav class="nav">
+            <a href="#calculator">Calculator</a>
+            <a href="#how-it-works">How It Works</a>
+            <a href="#about">About</a>
+        </nav>
+
+    </header>
+
+
+
+    <!-- =====================================================
+         HERO SECTION
+    ====================================================== -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <div class="hero-badge">
+                PMMSY Assistance Estimator
+            </div>
+
+            <h1>
+                Know Your Estimated
+                <span>Fisheries Assistance</span>
+            </h1>
+
+            <p>
+                Select your applicant category, choose an activity,
+                enter your estimated project cost and instantly see
+                an indicative assistance estimate.
+            </p>
+
+            <a href="#calculator" class="hero-button">
+                Calculate Now →
+            </a>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         CALCULATOR SECTION
+    ====================================================== -->
+
+    <section id="calculator" class="calculator-section">
+
+        <div class="section-heading">
+
+            <span>SUBSIDY CALCULATOR</span>
+
+            <h2>
+                Estimate Your Assistance
+            </h2>
+
+            <p>
+                Enter your project details below.
+            </p>
+
+        </div>
+
+
+        <div class="calculator-card">
+
+            <!-- APPLICANT CATEGORY -->
+
+            <div class="form-group">
+
+                <label for="category">
+                    Applicant Category
+                </label>
+
+                <select id="category">
+
+                    <option value="">
+                        Select Applicant Category
+                    </option>
+
+                    <option value="general">
+                        General
+                    </option>
+
+                    <option value="scst">
+                        SC / ST
+                    </option>
+
+                    <option value="women">
+                        Women
+                    </option>
+
+                </select>
+
+            </div>
+
+
+
+            <!-- ACTIVITY -->
+
+            <div class="form-group">
+
+                <label for="activity">
+                    Fisheries Activity
+                </label>
+
+                <select id="activity">
+
+                    <option value="">
+                        Select Fisheries Activity
+                    </option>
+
+                    <option value="growout">
+                        New Grow-out Pond
+                    </option>
+
+                    <option value="biofloc">
+                        Freshwater Biofloc
+                    </option>
+
+                    <option value="aquacultureInputs">
+                        Freshwater Aquaculture Inputs
+                    </option>
+
+                </select>
+
+            </div>
+
+
+
+            <!-- PROJECT COST -->
+
+            <div class="form-group">
+
+                <label for="projectCost">
+                    Estimated Project Cost
+                </label>
+
+                <div class="cost-input">
+
+                    <span>₹</span>
+
+                    <input
+                        type="number"
+                        id="projectCost"
+                        placeholder="Enter project cost"
+                        min="0"
+                    >
+
+                </div>
+
+            </div>
+
+
+
+            <!-- CALCULATE BUTTON -->
+
+            <button
+                type="button"
+                id="calculateBtn"
+                class="calculate-button"
+            >
+                Calculate Assistance →
+            </button>
+
+
+        </div>
+
+
+
+        <!-- =================================================
+             RESULT
+        ================================================== -->
+
+        <div
+            id="resultSection"
+            class="result-section"
+        >
+
+            <div class="result-card">
+
+                <div class="result-header">
+
+                    <span>
+                        ESTIMATED ASSISTANCE
+                    </span>
+
+                    <h2 id="resultTitle">
+                        Your Estimate
+                    </h2>
+
+                </div>
+
+
+                <div class="result-details">
+
+
+                    <div class="result-row">
+
+                        <span>
+                            Applicant Category
+                        </span>
+
+                        <strong id="resultCategory">
+                            -
+                        </strong>
+
+                    </div>
+
+
+
+                    <div class="result-row">
+
+                        <span>
+                            Selected Activity
+                        </span>
+
+                        <strong id="resultActivity">
+                            -
+                        </strong>
+
+                    </div>
+
+
+
+                    <div class="result-row">
+
+                        <span>
+                            Project Cost
+                        </span>
+
+                        <strong id="resultProjectCost">
+                            ₹0
+                        </strong>
+
+                    </div>
+
+
+
+                    <div class="result-row">
+
+                        <span>
+                            Eligible Project Cost
+                        </span>
+
+                        <strong id="resultEligibleCost">
+                            ₹0
+                        </strong>
+
+                    </div>
+
+
+
+                    <div class="result-row">
+
+                        <span>
+                            Assistance Rate
+                        </span>
+
+                        <strong id="resultRate">
+                            0%
+                        </strong>
+
+                    </div>
+
+
+
+                    <!-- ASSISTANCE -->
+
+                    <div class="assistance-box">
+
+                        <span>
+                            Estimated Assistance
+                        </span>
+
+                        <strong id="resultAssistance">
+                            ₹0
+                        </strong>
+
+                    </div>
+
+
+
+                    <!-- CONTRIBUTION -->
+
+                    <div class="result-row contribution-row">
+
+                        <span>
+                            Your Contribution
+                        </span>
+
+                        <strong id="resultContribution">
+                            ₹0
+                        </strong>
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- IMPORTANT NOTE -->
+
+                <div class="result-note">
+
+                    <strong>
+                        Important:
+                    </strong>
+
+                    <p>
+                        This is an indicative estimate.
+                        Final eligibility and assistance are subject
+                        to applicable PMMSY guidelines and approval
+                        by the competent authority.
+                    </p>
+
+                </div>
+
+
+
+                <!-- PRINT BUTTON -->
+
+                <div class="print-estimate-wrapper">
+
+                    <button
+                        type="button"
+                        id="printEstimateBtn"
+                        class="print-estimate-btn"
+                        onclick="printEstimate()"
+                    >
+                        🖨️ Print / Save Estimate
+                    </button>
+
+                    <button
+                        type="button"
+                        id="resetCalculatorBtn"
+                        class="reset-calculator-btn"
+                        onclick="resetCalculator()"
+                    >
+                        ↻ Reset Calculator
+                    </button>
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- =================================================
+                 ELIGIBILITY CHECKLIST
+            ================================================== -->
+
+            <div class="eligibility-box">
+
+                <h3>
+                    Eligibility & Important Checks
+                </h3>
+
+
+                <div class="check-item">
+
+                    <span class="check-icon">
+                        ✓
+                    </span>
+
+                    <span>
+                        Applicant category selected
+                    </span>
+
+                </div>
+
+
+                <div class="check-item">
+
+                    <span class="check-icon">
+                        ✓
+                    </span>
+
+                    <span>
+                        Fisheries activity selected
+                    </span>
+
+                </div>
+
+
+                <div class="check-item">
+
+                    <span class="check-icon">
+                        ✓
+                    </span>
+
+                    <span>
+                        Project cost entered
+                    </span>
+
+                </div>
+
+
+                <div class="check-item">
+
+                    <span class="check-icon">
+                        ✓
+                    </span>
+
+                    <span id="ceilingCheck">
+                        Project cost is within the applicable activity ceiling.
+                    </span>
+
+                </div>
+
+
+                <div class="warning-box">
+
+                    ⚠️ Additional scheme conditions may apply.
+
+                </div>
+
+
+                <p class="small-note">
+
+                    This checklist is only a preliminary screening.
+                    It does not confirm government eligibility or
+                    sanction of assistance.
+
+                </p>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 REQUIRED DOCUMENTS
+            ================================================== -->
+
+            <div class="documents-box">
+
+                <h3>
+                    📄 Required Documents Checklist
+                </h3>
+
+                <p>
+                    Select your category and activity to see a
+                    preliminary document checklist.
+                </p>
+
+
+                <div id="documentsList">
+
+                    <div class="documents-placeholder">
+
+                        Select your category and activity above
+                        to view the preliminary document checklist.
+
+                    </div>
+
+                </div>
+
+
+                <div class="warning-box">
+
+                    ⚠️ Document requirements may vary depending
+                    on the selected activity, applicant category
+                    and applicable government guidelines.
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         HOW IT WORKS
+    ====================================================== -->
+
+    <section
+        id="how-it-works"
+        class="how-it-works-section"
+    >
+
+        <div class="section-heading">
+
+            <span>
+                HOW IT WORKS
+            </span>
+
+            <h2>
+                Simple. Fast. Clear.
+            </h2>
+
+            <p>
+                Get an indicative estimate in four simple steps.
+            </p>
+
+        </div>
+
+
+        <!-- IMPORTANT:
+             Four cards are inside ONE container.
+             This prevents the 4th card from going outside
+             the section border.
+        -->
+
+        <div class="steps-container">
+
+
+            <!-- STEP 01 -->
+
+            <div class="step-card">
+
+                <div class="step-number">
+                    01
+                </div>
+
+                <h3>
+                    Select Category
+                </h3>
+
+                <p>
+                    Choose the applicable applicant category.
+                </p>
+
+            </div>
+
+
+
+            <!-- STEP 02 -->
+
+            <div class="step-card">
+
+                <div class="step-number">
+                    02
+                </div>
+
+                <h3>
+                    Select Activity
+                </h3>
+
+                <p>
+                    Choose the fisheries activity you are planning.
+                </p>
+
+            </div>
+
+
+
+            <!-- STEP 03 -->
+
+            <div class="step-card">
+
+                <div class="step-number">
+                    03
+                </div>
+
+                <h3>
+                    Enter Cost
+                </h3>
+
+                <p>
+                    Enter your estimated project cost.
+                </p>
+
+            </div>
+
+
+
+            <!-- STEP 04 -->
+
+            <div class="step-card">
+
+                <div class="step-number">
+                    04
+                </div>
+
+                <h3>
+                    Get Estimate
+                </h3>
+
+                <p>
+                    View your indicative assistance and contribution.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         ABOUT SECTION
+    ====================================================== -->
+
+    <section
+        id="about"
+        class="about-section"
+    >
+
+        <div class="about-card">
+
+            <div class="section-heading">
+
+                <span>
+                    ABOUT FISHASSIST
+                </span>
+
+                <h2>
+                    Making Fisheries Assistance Easier to Understand
+                </h2>
+
+            </div>
+
+
+            <p>
+
+                FishAssist is a demonstration prototype designed
+                to provide a simple way to understand an indicative
+                fisheries assistance estimate based on selected
+                applicant category, activity and project cost.
+
+            </p>
+
+
+            <p>
+
+                The tool is intended for educational and demonstration
+                purposes and does not replace official government
+                application or approval processes.
+
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         IMPORTANT INFORMATION
+    ====================================================== -->
+
+    <section class="important-section">
+
+        <div class="important-card">
+
+            <h2>
+                Important Information
+            </h2>
+
+
+            <p>
+
+                FishAssist is a demonstration prototype and is not
+                an official Government of India or Government of
+                Maharashtra portal.
+
+            </p>
+
+
+            <p>
+
+                The displayed amount is only an indicative estimate.
+                Actual eligibility, eligible project cost, assistance
+                and sanction are subject to applicable PMMSY
+                guidelines, state-level implementation rules and
+                approval by the competent authority.
+
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         PRINT SHEET
+         This section is hidden normally and shown only while
+         printing.
+    ====================================================== -->
+
+    <section id="printSheet">
+
+
+        <!-- PRINT HEADER -->
+
+        <div class="print-header">
+
+            <div class="print-logo">
+                🐟
+            </div>
+
+
+            <div>
+
+                <h1>
+                    FishAssist
+                </h1>
+
+                <p>
+                    PMMSY Assistance Estimate
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="print-divider"></div>
+
+
+        <h2>
+            Project Estimate
+        </h2>
+
+
+        <!-- PRINT META -->
+
+        <div class="print-meta">
+
+            <p>
+                Estimate ID:
+                <strong id="printEstimateId">
+                    -
+                </strong>
+            </p>
+
+
+            <p>
+                Generated:
+                <strong id="printGeneratedDate">
+                    -
+                </strong>
+            </p>
+
+        </div>
+
+
+
+        <!-- PRINT DETAILS -->
+
+        <div class="print-details">
+
+
+            <div class="print-row">
+
+                <span>
+                    Applicant Category
+                </span>
+
+                <strong id="printCategory">
+                    -
+                </strong>
+
+            </div>
+
+
+
+            <div class="print-row">
+
+                <span>
+                    Selected Activity
+                </span>
+
+                <strong id="printActivity">
+                    -
+                </strong>
+
+            </div>
+
+
+
+            <div class="print-row">
+
+                <span>
+                    Project Cost
+                </span>
+
+                <strong id="printProjectCost">
+                    ₹0
+                </strong>
+
+            </div>
+
+
+
+            <div class="print-row">
+
+                <span>
+                    Eligible Project Cost
+                </span>
+
+                <strong id="printEligibleCost">
+                    ₹0
+                </strong>
+
+            </div>
+
+
+
+            <div class="print-row">
+
+                <span>
+                    Assistance Rate
+                </span>
+
+                <strong id="printRate">
+                    0%
+                </strong>
+
+            </div>
+
+
+
+            <div class="print-assistance">
+
+                <span>
+                    Estimated Assistance
+                </span>
+
+                <strong id="printAssistance">
+                    ₹0
+                </strong>
+
+            </div>
+
+
+
+            <div class="print-row">
+
+                <span>
+                    Applicant Contribution
+                </span>
+
+                <strong id="printContribution">
+                    ₹0
+                </strong>
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- PRINT ELIGIBILITY -->
+
+        <h3>
+            Eligibility & Important Checks
+        </h3>
+
+
+        <div class="print-checklist">
+
+            <p>
+                ✓ Applicant category selected
+            </p>
+
+            <p>
+                ✓ Fisheries activity selected
+            </p>
+
+            <p>
+                ✓ Project cost entered
+            </p>
+
+            <p>
+                ✓ Applicable activity ceiling checked
+            </p>
+
+        </div>
+
+
+
+        <!-- PRINT DOCUMENTS -->
+
+        <h3>
+            Required Documents
+        </h3>
+
+
+        <div
+            id="printDocuments"
+            class="print-documents"
+        >
+
+            <p>
+                Identity / Aadhaar document
+            </p>
+
+            <p>
+                Bank account details
+            </p>
+
+            <p>
+                Project proposal / project report
+            </p>
+
+            <p>
+                Site / land-related documents, where applicable
+            </p>
+
+            <p>
+                SC / ST category certificate, where applicable
+            </p>
+
+        </div>
+
+
+
+        <!-- PRINT IMPORTANT NOTE -->
+
+        <div class="print-important">
+
+            <strong>
+                Important:
+            </strong>
+
+            This is an indicative estimate. Final eligibility,
+            eligible project cost, assistance and sanction are
+            subject to applicable PMMSY guidelines, state-level
+            implementation rules and approval by the competent
+            authority.
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div>
+
+                <strong>
+                    🐟 FishAssist
+                </strong>
+
+                <p>
+                    PMMSY Assistance Estimator
+                </p>
+
+            </div>
+
+
+            <div>
+
+                <p>
+                    Demonstration Prototype
+                </p>
+
+                <p>
+                    © 2026 FishAssist
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                For educational and demonstration purposes only.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ====================================================== -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
