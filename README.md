@@ -43,10 +43,48 @@ The goal is to make the estimation process easier to understand by allowing user
 
 ## 📁 Project Structure
 
-```text
-PMMSY-Assistance-Calculator/
-│
-├── index.html
-├── style.css
-├── script.js
-└── README.md
+- **index.html** — Main webpage
+- **style.css** — Styling and responsive design
+- **script.js** — Calculator logic and interactions
+- **README.md** — Project documentation
+- **.gitattributes** — Git configuration
+
+## 🌐 Deployment
+
+The application is deployed using **GitHub Pages**.
+
+### Live Website
+
+👉 [Open FishAssist](https://themansisonkamble-cmyk.github.io/PMMSY-Assistance-Calculator/)
+
+## 🔮 Future Improvements
+
+- Add more PMMSY fisheries activities
+- Expand activity-specific calculation rules
+- Add more detailed validation
+- Add multilingual support
+- Improve accessibility
+- Add official scheme reference links
+- Improve downloadable estimate generation
+- Add additional user guidance and help sections
+- Further refine the calculation data based on the latest applicable official guidelines
+
+## ⚠️ Disclaimer
+
+This calculator provides an **indicative estimate for informational purposes only**.
+
+The result does not constitute official government approval, sanction, or confirmation of eligibility.
+
+Actual eligibility, admissible project cost, assistance amount, documentation requirements, and applicable conditions may vary according to the latest applicable PMMSY guidelines and the decision of the competent authority.
+
+Users should verify the applicable rules and requirements with the relevant official authority before making financial or project decisions.
+
+## 👩‍💻 Author
+
+**Mansi Sonkamble**
+
+Computer Engineering | Web Development | JavaScript
+
+---
+
+⭐ If you find this project useful, consider giving the repository a star.
