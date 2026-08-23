@@ -2,6 +2,10 @@
 
 A web-based fisheries assistance estimation calculator designed to provide an indicative estimate based on applicant category, fisheries activity, and estimated project cost.
 
+## 🚀 Live Demo
+
+👉 [Try the PMMSY Assistance Calculator](https://themansisonkamble-cmyk.github.io/PMMSY-Assistance-Calculator/)
+
 ## ✨ Features
 
 - 👤 Applicant category selection
@@ -33,12 +37,9 @@ The goal is to make the estimation process easier to understand by allowing user
 2. Select the fisheries activity.
 3. Enter the estimated project cost.
 4. Click **Calculate Assistance**.
-5. The application calculates:
-   - Eligible project cost
-   - Assistance rate
-   - Estimated assistance
-   - Applicant contribution
+5. Review the calculated assistance estimate.
 6. Review the required documents checklist.
+7. Print or save the estimate if required.
 
 ## 📁 Project Structure
 
